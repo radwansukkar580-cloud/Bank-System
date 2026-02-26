@@ -1,0 +1,11 @@
+{
+    "name": "Radwan",
+    "balance": 4000.0,
+    "transactions": [
+        {
+            "type": "deposit",
+            "amount": 4000.0,
+            "time": "2026-02-27 00:13:31"
+        }
+    ]
+}
